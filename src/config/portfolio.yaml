@@ -941,13 +941,6 @@ skills:
     # LANGUAGE 3
     # ==========================================================
 
-    - language: "Russian"
-      level: "Basic"
-
-    # ==========================================================
-    # LANGUAGE 4
-    # ==========================================================
-
     - language: "German"
       level: "Basic"
 
@@ -1135,7 +1128,7 @@ contact:
   # CONTACT INFORMATION
   # ==========================================================
 
-  email: "satar.shamsi@gmail.com"
+  email: "satar.shams2@gmail.com"
 
   location: "Iran"
 
